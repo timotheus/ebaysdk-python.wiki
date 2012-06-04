@@ -1,5 +1,3 @@
-## Obtaining Credentials
-
  1. Go to developer.ebay.com and log in or create a new account
  2. Click on "My Account"
  3. Create a new Key Set
@@ -26,7 +24,7 @@ Sandbox/Production Usage
 
 Each eBay API has an endpoint for both production and sandbox usage. The production API is for live queries, but only allows a limited number of API calls per day (5000 by default). The sandbox API can be used to test the full buying and selling flow and has no quota, but requires test users to be created and only contains test listings. Please see the eBay Developer Documentation for more information on the sandbox.
 
-## Endpoints:
+## Endpoints
 
     Service 	        Sandbox Domain              Production Domain   HTTPS Required?
     -----------------------------------------------------------------------------------
