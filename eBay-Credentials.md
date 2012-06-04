@@ -1,4 +1,4 @@
- 1. Go to developer.ebay.com and log in or create a new account
+ 1. Go to [developer.ebay.com](http://developer.ebay.com/) and log in or create a new account
  2. Click on "My Account"
  3. Create a new Key Set
 
