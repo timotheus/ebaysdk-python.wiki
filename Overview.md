@@ -1,56 +1,54 @@
-Introduction
+## Introduction
 
 Here are some examples from the doctest scripts:
 
-= Finding API =
+## Finding API
 
-eBay's [http://developer.ebay.com/products/finding/ Finding API] is the newest and preferred API for searching and other functions. 
+eBay's [Finding API](http://developer.ebay.com/products/finding/) is the newest and preferred API for searching and other functions. 
 
-{{{
->>> f = finding()
->>> f.execute('findItemsAdvanced', tag('keywords', 'shoes'))        
->>> if not f.has_error():
-...     print f.v('itemSearchURL') != ''
-...     items = f.v('searchResult', 'item') 
-...     print len(items)
-...     print f.v('ack')
-...     print nodeText(f.response_dom().getElementsByTagName('ack')[0])
-... else:
-...     print f.error()
-... 
-True
-100
-Success
-Success
->>> print "itemId"
-itemId
->>> print f.v('country', mydict=items[0])
-US
->>> print f.v('itemId', mydict=items[0])
-270767512869
->>> print f.v('title', mydict=items[0])
-Womens shoes black cutout Pikolinos 41 11 M peep toe
->>> print f.v('primaryCategory', 'categoryId', mydict=items[0])
-45333
->>> 
->>> # examples using the response dom
-... titles = f.response_dom().getElementsByTagName('title')
->>> print titles[0].toxml()
-<title>Womens shoes black cutout Pikolinos 41 11 M peep toe</title>
->>> print nodeText(titles[0])
-Womens shoes black cutout Pikolinos 41 11 M peep toe
->>> 
->>> items = f.response_dom().getElementsByTagName('item')
->>> 
->>> # <shippingServiceCost currencyId="USD">4.75</shippingServiceCost>
-... shipCost = items[0].getElementsByTagName('shippingServiceCost')[0]
->>> print shipCost.attributes['currencyId'].value
-USD
->>> print nodeText(shipCost)
-9.5
-}}}
+    >>> f = finding()
+    >>> f.execute('findItemsAdvanced', tag('keywords', 'shoes'))        
+    >>> if not f.has_error():
+    ...     print f.v('itemSearchURL') != ''
+    ...     items = f.v('searchResult', 'item') 
+    ...     print len(items)
+    ...     print f.v('ack')
+    ...     print nodeText(f.response_dom().getElementsByTagName('ack')[0])
+    ... else:
+    ...     print f.error()
+    ... 
+    True
+    100
+    Success
+    Success
+    >>> print "itemId"
+    itemId
+    >>> print f.v('country', mydict=items[0])
+    US
+    >>> print f.v('itemId', mydict=items[0])
+    270767512869
+    >>> print f.v('title', mydict=items[0])
+    Womens shoes black cutout Pikolinos 41 11 M peep toe
+    >>> print f.v('primaryCategory', 'categoryId', mydict=items[0])
+    45333
+    >>> 
+    >>> # examples using the response dom
+    ... titles = f.response_dom().getElementsByTagName('title')
+    >>> print titles[0].toxml()
+    <title>Womens shoes black cutout Pikolinos 41 11 M peep toe</title>
+    >>> print nodeText(titles[0])
+    Womens shoes black cutout Pikolinos 41 11 M peep toe
+    >>> 
+    >>> items = f.response_dom().getElementsByTagName('item')
+    >>> 
+    >>> # <shippingServiceCost currencyId="USD">4.75</shippingServiceCost>
+    ... shipCost = items[0].getElementsByTagName('shippingServiceCost')[0]
+    >>> print shipCost.attributes['currencyId'].value
+    USD
+    >>> print nodeText(shipCost)
+    9.5
 
-= Shopping API = 
+## Shopping API
 
 The [http://developer.ebay.com/products/shopping/ Shopping API] is a newer API for eBay, designed to be fairly lightweight.
 
