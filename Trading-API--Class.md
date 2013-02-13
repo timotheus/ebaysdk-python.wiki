@@ -3,7 +3,13 @@ The eBay Trading API offers secure, authenticated access to private eBay data. U
 ### Usage
     
     from ebaysdk import trading
-    api = trading()
+    api = trading(appid="YOUR_APPID", devid="YOUR_DEVID", certid="YOUR_CERTID", token="YOUR_AUTH_TOKEN")
+
+### Sandbox Usage
+
+    from ebaysdk import trading
+    api = trading(domain='api.sandbox.ebay.com', 
+                  appid="YOUR_APPID", devid="YOUR_DEVID", certid="YOUR_CERTID", token="YOUR_AUTH_TOKEN")
 
 ### Public Methods
 
