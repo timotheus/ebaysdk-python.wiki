@@ -4,18 +4,21 @@ The eBay Trading API offers secure, authenticated access to private eBay data. U
     
     from ebaysdk import trading
     api = trading(appid="YOUR_APPID", devid="YOUR_DEVID", certid="YOUR_CERTID", token="YOUR_AUTH_TOKEN")
+    api.execute('GetUser', {})
 
 ### Usage With YAML
 Place a [YAML file](https://github.com/timotheus/ebaysdk-python/wiki/YAML-Configuration/) in your home or /etc/ directory and reference that filename when constructing the object. The default YAML filename is "ebay.yaml". If you use this name it will automatically get picked up.
 
     from ebaysdk import trading
     api = trading(config_file='myfile.yaml')
+    api.execute('GetUser', {})
 
 ### Sandbox Usage
 
     from ebaysdk import trading
     api = trading(domain='api.sandbox.ebay.com', 
                   appid="YOUR_APPID", devid="YOUR_DEVID", certid="YOUR_CERTID", token="YOUR_AUTH_TOKEN")
+    api.execute('GetUser', {})
 
 ### Public Methods
 
