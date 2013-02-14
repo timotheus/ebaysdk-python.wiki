@@ -1,28 +1,28 @@
-
 ##Usage
 
-    from ebaysdk import finding, parallel, nodeText
+    from ebaysdk import finding, shopping, parallel
 
     p = parallel()
 
-    h = html(parallel=p)
-    h.execute('http://www.ebay.com')
-    
-    f1 = finding(parallel=p)
-    f1.execute('findItemsAdvanced', {'keywords': 'shoes'})        
+    api1 = shopping(parallel=p)
+    api1.execute('FindPopularItems', {'QueryKeywords': 'Python'})
 
-    f2 = finding(parallel=p)
-    f2.execute('findItemsAdvanced', {'keywords': 'shirts'})        
+    api2 = finding(parallel=p)
+    api2.execute('findItemsAdvanced', {'keywords': 'shoes'})        
 
-    f3 = finding(parallel=p)
-    f3.execute('findItemsAdvanced', {'keywords': 'pants'})        
+    api3 = finding(parallel=p)
+    api3.execute('findItemsAdvanced', {'keywords': 'shirts'})        
+
+    api4 = finding(parallel=p)
+    api4.execute('findItemsAdvanced', {'keywords': 'pants'})        
 
     p.wait()
+    
+    if p.error():
+        raise Exception(p.error())
 
-    print h.response_content()
-    print f1.response_content()
-    print f2.response_content()
-    print f3.response_content()
+    print api1.response_content()
+    print api2.response_dict()
+    print api3.response_dict()
+    print api4.response_dict()
 
-    dom1 = f1.response_dom()
-    dom2 = f2.response_dom()
