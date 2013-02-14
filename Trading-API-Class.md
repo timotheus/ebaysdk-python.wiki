@@ -5,6 +5,12 @@ The eBay Trading API offers secure, authenticated access to private eBay data. U
     from ebaysdk import trading
     api = trading(appid="YOUR_APPID", devid="YOUR_DEVID", certid="YOUR_CERTID", token="YOUR_AUTH_TOKEN")
 
+### Usage With YAML
+Place a YAML file in your home or /etc/ directory and reference that filename when constructing the object. The default YAML filename is 'ebay.yaml'. If you use this name it will automatically get picked up.
+
+    from ebaysdk import trading
+    api = trading(config_file='myfile.yaml')
+
 ### Sandbox Usage
 
     from ebaysdk import trading
@@ -52,6 +58,15 @@ Return a dictionary of the HTTP response content.
 
 #### response_content()
 Returns the string content from HTTP response call.
+
+#### response_soup()
+Returns a BeautifulSoup object of the response
+
+#### response_code()
+Returns the HTTP response code.
+
+#### response_status()
+Returns the HTTP response status
 
 ### Trading API Use Cases
 
