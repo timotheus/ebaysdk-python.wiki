@@ -8,7 +8,7 @@ eBay Shopping APIs support performance-optimized, lightweight APIs for accessing
     print api.response_dict()
 
 ### Usage With YAML
-Place a [YAML file](https://github.com/timotheus/ebaysdk-python/wiki/YAML-Configuration/) in your home or /etc/ directory and reference that filename when constructing the object. The default YAML filename is "ebay.yaml". If you use this name it will automatically get picked up.
+Place a [YAML file](https://github.com/timotheus/ebaysdk-python/wiki/YAML-Configuration/) in your home or /etc/ directory and reference that filename when constructing the object. The default YAML filename is "ebay.yaml", if you use "ebay.yaml" name it will get picked up automatically.
 
     from ebaysdk import shopping
     api = shopping(config_file='myfile.yaml')
