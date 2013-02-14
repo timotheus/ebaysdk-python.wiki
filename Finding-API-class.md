@@ -2,7 +2,7 @@ The Finding API enables developers to access eBay's next generation search capab
 
 ### Usage
     
-    from ebaysdk import trading
+    from ebaysdk import finding
     api = finding(appid="YOUR_APPID")
     api.execute('findItemsAdvanced', {'keywords': 'Python'})
     print api.response_dict()
