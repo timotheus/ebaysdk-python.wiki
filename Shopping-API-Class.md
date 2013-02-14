@@ -24,9 +24,9 @@ Place a [YAML file](https://github.com/timotheus/ebaysdk-python/wiki/YAML-Config
 
 ### Public Methods
 
-#### finding(**kwargs)
+#### shopping(**kwargs)
 
-Keyword arguments to finding() constructor
+Keyword arguments to shopping() constructor
 
     domain        -- API endpoint (default: svcs.ebay.com)
     config_file   -- YAML defaults (default: ebay.yaml)
