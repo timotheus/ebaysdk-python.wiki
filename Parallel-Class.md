@@ -1,3 +1,5 @@
+The parallel class can be used to execute concurrent API calls.
+ 
 ##Usage
 
     from ebaysdk import finding, shopping, parallel
@@ -25,4 +27,3 @@
     print api2.response_dict()
     print api3.response_dict()
     print api4.response_dict()
-
