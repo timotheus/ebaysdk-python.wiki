@@ -68,3 +68,5 @@ Returns the string content from HTTP response call.
 [see more](https://www.x.com/developers/ebay/products/trading-api)
 
 ## More Examples
+
+[see samples](https://github.com/timotheus/ebaysdk-python/tree/master/samples)
