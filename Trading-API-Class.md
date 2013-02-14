@@ -5,6 +5,7 @@ The eBay Trading API offers secure, authenticated access to private eBay data. U
     from ebaysdk import trading
     api = trading(appid="YOUR_APPID", devid="YOUR_DEVID", certid="YOUR_CERTID", token="YOUR_AUTH_TOKEN")
     api.execute('GetUser', {})
+    print api.response_dict()
 
 ### Usage With YAML
 Place a [YAML file](https://github.com/timotheus/ebaysdk-python/wiki/YAML-Configuration/) in your home or /etc/ directory and reference that filename when constructing the object. The default YAML filename is "ebay.yaml". If you use this name it will automatically get picked up.
@@ -12,6 +13,7 @@ Place a [YAML file](https://github.com/timotheus/ebaysdk-python/wiki/YAML-Config
     from ebaysdk import trading
     api = trading(config_file='myfile.yaml')
     api.execute('GetUser', {})
+    print api.response_dict()
 
 ### Sandbox Usage
 
@@ -19,6 +21,7 @@ Place a [YAML file](https://github.com/timotheus/ebaysdk-python/wiki/YAML-Config
     api = trading(domain='api.sandbox.ebay.com', 
                   appid="YOUR_APPID", devid="YOUR_DEVID", certid="YOUR_CERTID", token="YOUR_AUTH_TOKEN")
     api.execute('GetUser', {})
+    print api.response_dict()
 
 ### Public Methods
 
@@ -26,15 +29,18 @@ Place a [YAML file](https://github.com/timotheus/ebaysdk-python/wiki/YAML-Config
 
 Keyword arguments to trading() constructor
 
-    domain        -- API endpoint (default: svcs.ebay.com)
+    domain        -- API endpoint (default: api.ebay.com)
     config_file   -- YAML defaults (default: ebay.yaml)
     debug         -- debugging enabled (default: False)
     warnings      -- warnings enabled (default: False)
-    uri           -- API endpoint uri (default: /services/search/FindingService/v1)
+    uri           -- API endpoint uri (default: /ws/api.dll)
     appid         -- eBay application id
-    siteid        -- eBay country site id (default: EBAY-US)
-    compatibility -- version number (default: 1.0.0)
-    https         -- execute of https (default: False)
+    devid         -- eBay developer id
+    certid        -- eBay cert id
+    token         -- eBay application/user token
+    siteid        -- eBay country site id (default: 0 (US))
+    compatibility -- version number (default: 648)
+    https         -- execute of https (default: True)
     proxy_host    -- proxy hostname
     proxy_port    -- proxy port number
     timeout       -- HTTP request timeout (default: 20)
@@ -71,7 +77,7 @@ Returns the HTTP response code.
 #### response_status()
 Returns the HTTP response status
 
-### Trading API Use Cases
+### API Use Cases
 
 * Unpaid Item Disputes
 * Listing Items
