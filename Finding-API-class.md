@@ -47,7 +47,7 @@ Keyword arguments to finding() constructor
 #### execute(verb, data)
 Execute the HTTP request.
 
-    api.execute('GetUser', {})
+    api.execute('findItemsAdvanced', {'keywords': 'Python'})
 
 #### error()
 Returns a string of the HTTP call errors
