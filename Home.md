@@ -7,6 +7,7 @@ Support ...TBD
 ##Getting Started
 
 * [YAML Configuration](https://github.com/timotheus/ebaysdk-python/wiki/YAML-Configuration)
+* [Understanding eBay Credentials](https://github.com/timotheus/ebaysdk-python/wiki/eBay-Credentials)
 * [Trading API Class](https://github.com/timotheus/ebaysdk-python/wiki/Trading-API-Class)
 * [Finding API Class](https://github.com/timotheus/ebaysdk-python/wiki/Finding-API-Class)
 * [Shopping API Class](https://github.com/timotheus/ebaysdk-python/wiki/Shopping-API-Class)
