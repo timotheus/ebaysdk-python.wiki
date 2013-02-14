@@ -1,6 +1,6 @@
 This SDK is a dead-simple, programatic inteface into the eBay APIs. It simplifies development and cuts development time by standerizing calls, response processing, error handling, debugging across the Finding, Shopping, Merchandising, & Trading APIs. 
 
-In order to use eBay aspects of this utility you must first register with eBay to get your [http://developer.ebay.com](developer credentials).
+In order to use eBay aspects of this utility you must first register with eBay to get your [developer credentials](http://developer.ebay.com).
 
 Support ...TBD
 
@@ -12,4 +12,3 @@ Support ...TBD
 * [Shopping API Class](https://github.com/timotheus/ebaysdk-python/wiki/Shopping-API-Class)
 * [HTML Class](https://github.com/timotheus/ebaysdk-python/wiki/HTML-Class)
 * [Parallel Class](https://github.com/timotheus/ebaysdk-python/wiki/Parallel-Class)
-
