@@ -4,20 +4,23 @@ The Finding API enables developers to access eBay's next generation search capab
     
     from ebaysdk import trading
     api = finding(appid="YOUR_APPID")
-    api.execute('GetUser', {})
+    api.execute('findItemsAdvanced', {'keywords': 'Python'})
+    print api.response_dict()
 
 ### Usage With YAML
 Place a [YAML file](https://github.com/timotheus/ebaysdk-python/wiki/YAML-Configuration/) in your home or /etc/ directory and reference that filename when constructing the object. The default YAML filename is "ebay.yaml". If you use this name it will automatically get picked up.
 
     from ebaysdk import finding
     api = finding(config_file='myfile.yaml')
-    api.execute('GetUser', {})
+    api.execute('findItemsAdvanced', {'keywords': 'Python'})
+    print api.response_dict()
 
 ### Sandbox Usage
 
     from ebaysdk import finding
     api = finding(domain='svcs.sandbox.ebay.com', appid="YOUR_APPID")
-    api.execute('GetUser', {})
+    api.execute('findItemsAdvanced', {'keywords': 'Python'})
+    print api.response_dict()
 
 ### Public Methods
 
