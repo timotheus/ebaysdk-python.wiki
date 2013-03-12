@@ -2,7 +2,17 @@ This SDK is a dead-simple, programatic inteface into the eBay APIs. It simplifie
 
 In order to use eBay aspects of this utility you must first register with eBay to get your [developer credentials](http://developer.ebay.com).
 
-Support ...TBD
+Support
+-------
+
+For developer support regarding the SDK code base please use this project's [Github issue tracking](https://github.com/timotheus/ebaysdk-perl/issues).
+
+For developer support regarding the eBay APIs please use the [eBay Developer Forums](https://www.x.com/developers/ebay/forums).
+
+License
+-------
+
+[COMMON DEVELOPMENT AND DISTRIBUTION LICENSE](http://opensource.org/licenses/CDDL-1.0) Version 1.0 (CDDL-1.0)
 
 ##Getting Started
 
