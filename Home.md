@@ -21,5 +21,6 @@ License
 * [Trading API Class](https://github.com/timotheus/ebaysdk-python/wiki/Trading-API-Class)
 * [Finding API Class](https://github.com/timotheus/ebaysdk-python/wiki/Finding-API-Class)
 * [Shopping API Class](https://github.com/timotheus/ebaysdk-python/wiki/Shopping-API-Class)
+* [Merchandising API Class](https://github.com/timotheus/ebaysdk-python/wiki/Merchandising-API-Class)
 * [HTML Class](https://github.com/timotheus/ebaysdk-python/wiki/HTML-Class)
 * [Parallel Class](https://github.com/timotheus/ebaysdk-python/wiki/Parallel-Class)
