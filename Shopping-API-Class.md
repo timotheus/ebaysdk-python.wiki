@@ -73,6 +73,9 @@ Returns the HTTP response code.
 #### response_status()
 Returns the HTTP response status
 
+#### response_codes()
+Returns an array of eBay response codes
+
 ### API Use Cases
 
 [see more](https://www.x.com/developers/ebay/products/shopping-api)
