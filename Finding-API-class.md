@@ -31,6 +31,7 @@ Keyword arguments to finding() constructor
     domain        -- API endpoint (default: svcs.ebay.com)
     config_file   -- YAML defaults (default: ebay.yaml)
     debug         -- debugging enabled (default: False)
+    errors        -- warnings enabled (default: True)
     warnings      -- warnings enabled (default: False)
     uri           -- API endpoint uri (default: /services/search/FindingService/v1)
     appid         -- eBay application id
