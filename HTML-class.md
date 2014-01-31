@@ -3,10 +3,12 @@ This HTML class can be used to make traditional HTTP/REST calls.
 ##Usage
 
     from ebaysdk import html
-    api = html()
-    api.execute('https://github.com/timotheus/ebaysdk-python/wiki.atom')
-    print api.response_dict()
-
+    try:
+        api = html()
+        api.execute('https://github.com/timotheus/ebaysdk-python/wiki.atom')
+        print api.response_dict()
+    except ConnectionError as e:
+        raise e
 
 ### Public Methods
 
