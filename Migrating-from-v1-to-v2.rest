@@ -38,8 +38,8 @@ What's New?
   assert(type(item.listingInfo.endTime)==datetime.datetime)
   ```
 
-Potential Code Changes
-----------------------
+The Old the New
+---------------
 
 * Module Imports
 
