@@ -41,24 +41,29 @@ Potential Code Changes
 
 * Imports
   * Previous imports
-  `from ebaysdk import finding`
+
+  ```from ebaysdk import finding```
 
   * New imports
-  `from ebaysdk.finding import Connection as finding`
+
+  ```from ebaysdk.finding import Connection as finding```
 
 * execute() method returns a response object instead of self. 
+
   ```
   api = Finding()
   response = api.execute(…)
   ```
 * Accessing response data
   * Previous
+
   ```
   api.response_dict()
   api.response_dom()
   api.response_obj()
   ```
   * New
+
   ```
   api.response.reply
   api.response.dict() *
@@ -68,10 +73,12 @@ Potential Code Changes
   \* `api.response.dict()` will now return a dictionary instead of a dictionary like object.
 
   * Previous
+
   ```
   api.response_dict().Ack
   ```
   * New
+
   ```
   api.response.dict()[‘Ack’]
   api.response.reply.Ack
@@ -80,11 +87,13 @@ Potential Code Changes
 * lxml.etree is the new default XML parser instead of ElementTree. lxml (http://lxml.de/api.html) has a slightly different interface. Any code that leverages the ElementTree DOM will need to change.
 
   * Previous
+
   ```
   dom = api.response_dom()
   dom.getElementsByTagName(‘tagname’)
   ```
   * New
+
   ```
   dom = api.response.dom()
   dom.findall(‘tagname’)
