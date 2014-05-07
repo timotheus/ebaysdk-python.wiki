@@ -39,7 +39,7 @@ What's New?
 Potential Code Changes
 ----------------------
 
-* Imports
+* Module Imports
 
   * Previous imports
 
@@ -60,6 +60,7 @@ Potential Code Changes
   response = api.execute(…)
   ```
 * Accessing response data
+
   * Previous
 
   ```
@@ -97,6 +98,7 @@ Potential Code Changes
   dom = api.response_dom()
   dom.getElementsByTagName(‘tagname’)
   ```
+
   * New
 
   ```
