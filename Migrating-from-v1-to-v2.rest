@@ -12,10 +12,6 @@ Summary of Changes
 * Added ebaysdk exception classes
 * Modified utils.py (dict2xml, xml2dict)
 
-:Summary:
-  * test
-  * test2
-
 What's New?
 -----------
 
