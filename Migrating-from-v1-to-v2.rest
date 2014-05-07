@@ -18,7 +18,6 @@ What's New?
 * The new response class (response.py)
   
   * methods - `response.reply`, `response.dom()`, `response.dict()`, `response.json()`
-  
   * benefits of using `response.reply`
      
      * object representation of the response content (perfect for introspection in iPython)
