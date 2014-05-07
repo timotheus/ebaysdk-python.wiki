@@ -42,11 +42,15 @@ Potential Code Changes
 * Imports
   * Previous imports
 
-  ```from ebaysdk import finding```
+  ```
+  from ebaysdk import finding
+  ```
 
   * New imports
 
-  ```from ebaysdk.finding import Connection as finding```
+  ```
+  from ebaysdk.finding import Connection as finding
+  ```
 
 * execute() method returns a response object instead of self. 
 
