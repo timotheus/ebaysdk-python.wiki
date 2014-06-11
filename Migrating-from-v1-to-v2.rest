@@ -1,7 +1,7 @@
 Migrating from ebaysdk v1 to v2
 ===============================
 
-After lots of planning and beating my head against the wall, version 2 of this SDK has come to contain a few changes that break backward compatibility. These changes were necessary to optimize this project and help keep it moving forward. Below I’ll highlight the changes and point out code changes that you may need to make.
+Sadly version 2 of this SDK has come to contain a few changes that break backward compatibility. These changes were necessary to optimize this project and help keep it moving forward. Below I’ll highlight the changes and point out code changes that you may need to make.
 
 Summary of Changes
 ------------------
