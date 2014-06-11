@@ -2,34 +2,35 @@ eBay Shopping APIs support performance-optimized, lightweight APIs for accessing
 
 ### Usage
     
-    from ebaysdk import shopping
+    from ebaysdk.shopping import Connection as Shopping
     try:    
-        api = shopping(appid="YOUR_APPID")
-        api.execute('FindPopularItems', {'QueryKeywords': 'Python'})
-        print api.response_dict()
+        api = Shopping(appid="YOUR_APPID")
+        response = api.execute('FindPopularItems', {'QueryKeywords': 'Python'})
+        print(response.dict())
     except ConnectionError as e:
-        raise e
+        print(e)
+        print(e.response.dict())
 
 ### Usage With YAML
 Place a [YAML file](https://github.com/timotheus/ebaysdk-python/wiki/YAML-Configuration/) in your home or /etc/ directory and reference that filename when constructing the object. The default YAML filename is "ebay.yaml", if you use "ebay.yaml" name it will get picked up automatically.
 
-    from ebaysdk import shopping
+    from ebaysdk.shopping import Connection as Shopping
     api = shopping(config_file='myfile.yaml')
-    api.execute('FindPopularItems', {'QueryKeywords': 'Python'})
-    print api.response_dict()
+    response = api.execute('FindPopularItems', {'QueryKeywords': 'Python'})
+    print(response.dict())
 
 ### Sandbox Usage
 
-    from ebaysdk import shopping
+    from ebaysdk.shopping import Connection as Shopping
     api = shopping(domain='svcs.sandbox.ebay.com', appid="YOUR_APPID")
-    api.execute('FindPopularItems', {'QueryKeywords': 'Python'})
-    print api.response_dict()
+    response = api.execute('FindPopularItems', {'QueryKeywords': 'Python'})
+    print(response.dict())
 
 ### Public Methods
 
-#### shopping(**kwargs)
+#### Shopping(**kwargs)
 
-Keyword arguments to shopping() constructor
+Keyword arguments to Shopping() constructor
 
     domain        -- API endpoint (default: svcs.ebay.com)
     config_file   -- YAML defaults (default: ebay.yaml)
@@ -59,17 +60,14 @@ Returns a string of the HTTP call errors
     if api.error():
         print "has errors: %s" % api.error()
 
-#### response_dom()
-Return a DOM object (xml.dom.minidom) of the HTTP response content.
+#### response.dom()
+Return a DOM object (lxml dom) of the HTTP response content.
 
-#### response_dict()
+#### response.dict()
 Return a dictionary of the HTTP response content.
 
-#### response_content()
+#### response.content
 Returns the string content from HTTP response call.
-
-#### response_soup()
-Returns a BeautifulSoup object of the response
 
 #### response_code()
 Returns the HTTP response code.
