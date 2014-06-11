@@ -52,13 +52,16 @@ Keyword arguments to Shopping() constructor
 #### execute(verb, data)
 Execute the HTTP request.
 
-    api.execute('FindPopularItems', {'QueryKeywords': 'Python'})
+    response = api.execute('FindPopularItems', {'QueryKeywords': 'Python'})
 
 #### error()
 Returns a string of the HTTP call errors
 
     if api.error():
         print "has errors: %s" % api.error()
+
+#### response.reply
+Returns a response data object
 
 #### response.dom()
 Return a DOM object (lxml dom) of the HTTP response content.
