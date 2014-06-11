@@ -32,7 +32,7 @@ Place a [YAML file](https://github.com/timotheus/ebaysdk-python/wiki/YAML-Config
 
 ### Public Methods
 
-#### finding(**kwargs)
+#### Finding(**kwargs)
 
 Keyword arguments to finding() constructor
 
