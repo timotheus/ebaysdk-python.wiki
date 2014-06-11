@@ -16,6 +16,7 @@ License
 
 ##Getting Started
 
+* [Migrating from v1 to v2 of the SDK](https://github.com/timotheus/ebaysdk-python/wiki/Migrating-from-v1-to-v2)
 * [YAML Configuration](https://github.com/timotheus/ebaysdk-python/wiki/YAML-Configuration)
 * [Understanding eBay Credentials](https://github.com/timotheus/ebaysdk-python/wiki/eBay-Credentials)
 * [Trading API Class](https://github.com/timotheus/ebaysdk-python/wiki/Trading-API-Class)
