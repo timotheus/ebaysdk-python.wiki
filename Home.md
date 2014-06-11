@@ -1,4 +1,4 @@
-This SDK is a dead-simple, programatic interface into the eBay APIs. It simplifies development and cuts development time by standardizing calls, response processing, error handling, debugging across the Finding, Shopping, Merchandising, & Trading APIs. 
+This SDK is a programmatic interface into the eBay APIs. It simplifies development and cuts development time by standardizing calls, response processing, error handling, and debugging across the Finding, Shopping, Merchandising & Trading APIs.
 
 In order to use eBay aspects of this utility you must first register with eBay to get your [developer credentials](http://developer.ebay.com).
 
