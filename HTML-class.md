@@ -2,19 +2,21 @@ This HTML class can be used to make traditional HTTP/REST calls.
 
 ##Usage
 
-    from ebaysdk import html
+    from ebaysdk.http import Connection as HTTP
+
     try:
-        api = html()
-        api.execute('https://github.com/timotheus/ebaysdk-python/wiki.atom')
-        print api.response_dict()
+        api = HTTP()
+        response = api.execute('https://github.com/timotheus/ebaysdk-python/wiki.atom')
+        print(response.dict())
     except ConnectionError as e:
-        raise e
+        print(e)
+        print(e.response.content)
 
 ### Public Methods
 
-#### html(**kwargs)
+#### HTTP(**kwargs)
 
-Keyword arguments to html() constructor
+Keyword arguments to HTTP() constructor
 
     debug         -- debugging enabled (default: False)
     method        -- GET/POST/PUT (default: GET)
@@ -34,17 +36,14 @@ Returns a string of the HTTP call errors
     if api.error():
         print "has errors: %s" % api.error()
 
-#### response_dom()
-Return a DOM object (xml.dom.minidom) of the HTTP response content.
+#### response.dom()
+Return a DOM object (lxml dom) of the HTTP response content.
 
-#### response_dict()
+#### response.dict()
 Return a dictionary of the HTTP response content.
 
-#### response_content()
+#### response.content
 Returns the string content from HTTP response call.
-
-#### response_soup()
-Returns a BeautifulSoup object of the response
 
 #### response_code()
 Returns the HTTP response code.
