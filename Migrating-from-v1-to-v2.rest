@@ -38,6 +38,15 @@ What's New?
   assert(type(item.listingInfo.endTime)==datetime.datetime)
   ```
 
+* The exception classes now contain the response class
+
+  ```
+  except ConnectionError as e:
+    print(e)
+    print(e.response.dict())
+  ```
+
+
 The Old and the New
 -------------------
 
