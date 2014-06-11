@@ -2,35 +2,39 @@ The eBay Trading API offers secure, authenticated access to private eBay data. U
 
 ### Usage
     
-    from ebaysdk import trading
+    from ebaysdk.trading import Connection as Trading
     try:    
-        api = trading(appid="YOUR_APPID", devid="YOUR_DEVID", certid="YOUR_CERTID", token="YOUR_AUTH_TOKEN")
-        api.execute('GetUser', {})
-        print api.response_dict()
+        api = Trading(appid="YOUR_APPID", devid="YOUR_DEVID", certid="YOUR_CERTID", token="YOUR_AUTH_TOKEN")
+        response = api.execute('GetUser', {})
+        print(response.dict())
+        print(response.reply)
     except ConnectionError as e:
-        raise e
+        print(e)
+        print(e.response.dict())
 
 ### Usage With YAML
 Place a [YAML file](https://github.com/timotheus/ebaysdk-python/wiki/YAML-Configuration/) in your home or /etc/ directory and reference that filename when constructing the object. The default YAML filename is "ebay.yaml". If you use this name it will automatically get picked up.
 
-    from ebaysdk import trading
-    api = trading(config_file='myfile.yaml')
-    api.execute('GetUser', {})
-    print api.response_dict()
+    from ebaysdk.trading import Connection as Trading
+    api = Trading(config_file='myfile.yaml')
+    response = api.execute('GetUser', {})
+    print(response.dict())
+    print(response.reply)
 
 ### Sandbox Usage
 
-    from ebaysdk import trading
-    api = trading(domain='api.sandbox.ebay.com', 
+    from ebaysdk.trading import Connection as Trading
+    api = Trading(domain='api.sandbox.ebay.com', 
                   appid="YOUR_APPID", devid="YOUR_DEVID", certid="YOUR_CERTID", token="YOUR_AUTH_TOKEN")
-    api.execute('GetUser', {})
-    print api.response_dict()
+    response = api.execute('GetUser', {})
+    print(response.dict())
+    print(response.reply)
 
 ### Public Methods
 
-#### trading(**kwargs)
+#### Trading(**kwargs)
 
-Keyword arguments to trading() constructor
+Keyword arguments to Trading() constructor
 
     domain        -- API endpoint (default: api.ebay.com)
     config_file   -- YAML defaults (default: ebay.yaml)
@@ -55,7 +59,7 @@ Keyword arguments to trading() constructor
 #### execute(verb, data)
 Execute the HTTP request.
 
-    api.execute('GetUser', {})
+    response = api.execute('GetUser', {})
 
 #### error()
 Returns a string of the HTTP call errors
@@ -63,17 +67,17 @@ Returns a string of the HTTP call errors
     if api.error():
         print "has errors: %s" % api.error()
 
-#### response_dom()
-Return a DOM object (xml.dom.minidom) of the HTTP response content.
+#### response.dom()
+Return a DOM object (lxml dom) of the HTTP response content.
 
-#### response_dict()
+#### response.dict()
 Return a dictionary of the HTTP response content.
 
-#### response_content()
+#### response.content
 Returns the string content from HTTP response call.
 
-#### response_soup()
-Returns a BeautifulSoup object of the response
+#### response.reply
+Returns a response data object
 
 #### response_code()
 Returns the HTTP response code.
