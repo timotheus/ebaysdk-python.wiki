@@ -7,6 +7,7 @@ eBay Shopping APIs support performance-optimized, lightweight APIs for accessing
         api = Shopping(appid="YOUR_APPID")
         response = api.execute('FindPopularItems', {'QueryKeywords': 'Python'})
         print(response.dict())
+        print(response.reply)
     except ConnectionError as e:
         print(e)
         print(e.response.dict())
