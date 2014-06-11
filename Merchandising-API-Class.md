@@ -2,33 +2,36 @@ The Merchandising API provides developers with an easy way to surface available 
 
 ### Usage
     
-    from ebaysdk import merchandising
+    from ebaysdk.merchandising import Connection as Merchandising
     try:
-        api = merchandising(appid="YOUR_APPID")
-        api.execute('getMostWatchedItems', {'maxResults': 10})
-        print api.response_dict()
+        api = Merchandising(appid="YOUR_APPID")
+        response = api.execute('getMostWatchedItems', {'maxResults': 10})
+        print(response.dict())
+        print(response.reply)
     except ConnectionError as e:
-        raise e
+        print(e)
+        print(e.response.dict())
+
 ### Usage With YAML
 Place a [YAML file](https://github.com/timotheus/ebaysdk-python/wiki/YAML-Configuration/) in your home or /etc/ directory and reference that filename when constructing the object. The default YAML filename is "ebay.yaml". If you use this name it will automatically get picked up.
 
-    from ebaysdk import merchandising
+    from ebaysdk.merchandising import Connection as Merchandising
     api = merchandising(config_file='myfile.yaml')
-    api.execute('getMostWatchedItems', {'maxResults': 10})
-    print api.response_dict()
+    response = api.execute('getMostWatchedItems', {'maxResults': 10})
+    print(response.dict())
 
 ### Sandbox Usage
 
-    from ebaysdk import merchandising
-    api = merchandising(domain='svcs.sandbox.ebay.com', appid="YOUR_APPID")
-    api.execute('getMostWatchedItems', {'maxResults': 10})
-    print api.response_dict()
+    from ebaysdk.merchandising import Connection as Merchandising
+    api = Merchandising(domain='svcs.sandbox.ebay.com', appid="YOUR_APPID")
+    response = api.execute('getMostWatchedItems', {'maxResults': 10})
+    print(response.dict())
 
 ### Public Methods
 
-#### merchandising(**kwargs)
+#### Merchandising(**kwargs)
 
-Keyword arguments to merchandising() constructor
+Keyword arguments to Merchandising() constructor
 
     domain        -- API endpoint (default: svcs.ebay.com)
     config_file   -- YAML defaults (default: ebay.yaml)
@@ -49,7 +52,7 @@ Keyword arguments to merchandising() constructor
 #### execute(verb, data)
 Execute the HTTP request.
 
-    api.execute('getMostWatchedItems', {'maxResults': 20})
+    response = api.execute('getMostWatchedItems', {'maxResults': 20})
 
 #### error()
 Returns a string of the HTTP call errors
@@ -57,17 +60,17 @@ Returns a string of the HTTP call errors
     if api.error():
         print "has errors: %s" % api.error()
 
-#### response_dom()
-Return a DOM object (xml.dom.minidom) of the HTTP response content.
+#### response.dom()
+Return a DOM object (lxml dom) of the HTTP response content.
 
-#### response_dict()
+#### response.dict()
 Return a dictionary of the HTTP response content.
 
-#### response_content()
+#### response.content
 Returns the string content from HTTP response call.
 
-#### response_soup()
-Returns a BeautifulSoup object of the response
+#### response.reply
+Returns a response data object
 
 #### response_code()
 Returns the HTTP response code.
