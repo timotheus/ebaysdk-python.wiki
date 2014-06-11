@@ -56,13 +56,16 @@ Keyword arguments to finding() constructor
 #### execute(verb, data)
 Execute the HTTP request.
 
-    api.execute('findItemsAdvanced', {'keywords': 'Python'})
+    response = api.execute('findItemsAdvanced', {'keywords': 'Python'})
 
 #### error()
 Returns a string of the HTTP call errors
 
     if api.error():
         print "has errors: %s" % api.error()
+
+#### response.reply
+Return a response data object.
 
 #### response.dom()
 Return a DOM object (lxml dom) of the HTTP response content.
