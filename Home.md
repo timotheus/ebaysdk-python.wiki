@@ -7,7 +7,7 @@ Support
 
 For developer support regarding the SDK code base please use this project's [Github issue tracking](https://github.com/timotheus/ebaysdk-perl/issues).
 
-For developer support regarding the eBay APIs please use the [eBay Developer Forums](https://www.x.com/developers/ebay/forums).
+For developer support regarding the eBay APIs please use the [eBay Developer Forums](https://go.developer.ebay.com/developers/ebay/forums-support/support).
 
 License
 -------
