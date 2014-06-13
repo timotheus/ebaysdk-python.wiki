@@ -96,7 +96,7 @@ Returns an array of eBay response codes
 * Searching by Keywords
 * Searching by Product
 
-[see more](https://www.x.com/developers/ebay/products/finding-api)
+[see more](https://developer.ebay.com/DevZone/finding/Concepts/FindingAPIGuide.html)
 
 ## More Examples
 
