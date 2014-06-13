@@ -84,7 +84,7 @@ Returns the HTTP response status
 * Increase Affiliate Commission Revenue
 * Optimize Your Selling Strategy
 
-[see more](https://www.x.com/developers/ebay/products/merchandising-api)
+[see more](https://go.developer.ebay.com/developers/ebay/products/merchandising-api)
 
 ## More Examples
 
