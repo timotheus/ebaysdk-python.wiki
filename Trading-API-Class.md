@@ -100,7 +100,7 @@ Returns an array of eBay response codes
 * Searching for Items
 * Working with Seller Events
 
-[see more](https://www.x.com/developers/ebay/products/trading-api)
+[see more](https://go.developer.ebay.com/developers/ebay/products/trading-api)
 
 ## More Examples
 
