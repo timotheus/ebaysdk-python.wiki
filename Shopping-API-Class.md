@@ -84,7 +84,7 @@ Returns an array of eBay response codes
 
 ### API Use Cases
 
-[see more](https://www.x.com/developers/ebay/products/shopping-api)
+[see more](https://go.developer.ebay.com/developers/ebay/products/shopping-api)
 
 ## More Examples
 
