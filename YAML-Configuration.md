@@ -33,9 +33,13 @@ The YAML file can be used to configure your ebaysdk. Values defined in the YAML 
 ##Usage
 By default the SDK will look for a file named "ebay.yaml" in the current, home, and /etc directories; and in this order. The name of this file can be changed, it just needs to be passed along to the constructor.
 
-    api = trading(config_file='myebay.yaml')
+    ebaysdk.finding.Connection(config_file='myebay.yaml')
+
+##Usage - using the SDK without YAML configuration
+
+    ebaysdk.finding.Connection(appid="...", config_file=None)
 
 ##Which value takes precedence?
 Values defined when instantiating the object will override any of the YAML defaults.
  
-    api = trading(appid='MYAPPID', compatibility='987')
+    ebaysdk.finding.Connection(appid='MYAPPID', compatibility='987')
