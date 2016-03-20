@@ -16,14 +16,14 @@ eBay Shopping APIs support performance-optimized, lightweight APIs for accessing
 Place a [YAML file](https://github.com/timotheus/ebaysdk-python/wiki/YAML-Configuration/) in your home or /etc/ directory and reference that filename when constructing the object. The default YAML filename is "ebay.yaml", if you use "ebay.yaml" name it will get picked up automatically.
 
     from ebaysdk.shopping import Connection as Shopping
-    api = shopping(config_file='myfile.yaml')
+    api = Shopping(config_file='myfile.yaml')
     response = api.execute('FindPopularItems', {'QueryKeywords': 'Python'})
     print(response.dict())
 
 ### Sandbox Usage
 
     from ebaysdk.shopping import Connection as Shopping
-    api = shopping(domain='svcs.sandbox.ebay.com', appid="YOUR_APPID")
+    api = Shopping(domain='svcs.sandbox.ebay.com', appid="YOUR_APPID")
     response = api.execute('FindPopularItems', {'QueryKeywords': 'Python'})
     print(response.dict())
 
