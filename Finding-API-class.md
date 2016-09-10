@@ -5,7 +5,7 @@ The Finding API enables developers to access eBay's next generation search capab
     from ebaysdk.finding import Connection as Finding
     from ebaysdk.exception import ConnectionError
     try:
-        api = Finding(appid="YOUR_APPID")
+        api = Finding(appid="YOUR_APPID", config_file=None)
         response = api.execute('findItemsAdvanced', {'keywords': 'Python'})
         print(response.dict())
     except ConnectionError as e:
@@ -28,7 +28,7 @@ Place a [YAML file](https://github.com/timotheus/ebaysdk-python/wiki/YAML-Config
 ### Sandbox Usage
 
     from ebaysdk.finding import Connection as Finding
-    api = Finding(domain='svcs.sandbox.ebay.com', appid="YOUR_APPID")
+    api = Finding(domain='svcs.sandbox.ebay.com', appid="YOUR_APPID", config_file=None)
     response = api.execute('findItemsAdvanced', {'keywords': 'Python'})
     print(response.dict())
 
