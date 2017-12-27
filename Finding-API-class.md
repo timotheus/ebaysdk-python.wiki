@@ -2,35 +2,44 @@ The Finding API enables developers to access eBay's next generation search capab
 
 ### Usage
     
-    from ebaysdk.finding import Connection as Finding
-    from ebaysdk.exception import ConnectionError
-    try:
-        api = Finding(appid="YOUR_APPID", config_file=None)
-        response = api.execute('findItemsAdvanced', {'keywords': 'Python'})
-        print(response.dict())
-    except ConnectionError as e:
-        print(e)
-        print(e.response.dict())
+```python
+from ebaysdk.finding import Connection as Finding
+from ebaysdk.exception import ConnectionError
+
+try:
+    api = Finding(appid="YOUR_APPID", config_file=None)
+    response = api.execute('findItemsAdvanced', {'keywords': 'Python'})
+    print(response.dict())
+except ConnectionError as e:
+    print(e)
+    print(e.response.dict())
+```
 
 ### Usage With YAML
 Place a [YAML file](https://github.com/timotheus/ebaysdk-python/wiki/YAML-Configuration/) in your home or /etc/ directory and reference that filename when constructing the object. The default YAML filename is "ebay.yaml". If you use this name it will automatically get picked up.
 
-    from ebaysdk.finding import Connection as Finding
-    from ebaysdk.exception import ConnectionError
-    try:
-        api = Finding(config_file='myfile.yaml')
-        response = api.execute('findItemsAdvanced', {'keywords': 'Python'})
-        print(response.dict())
-    except ConnectionError as e:
-        print(e)
-        print(e.response.dict())
+```python
+from ebaysdk.finding import Connection as Finding
+from ebaysdk.exception import ConnectionError
+
+try:
+    api = Finding(config_file='myfile.yaml')
+    response = api.execute('findItemsAdvanced', {'keywords': 'Python'})
+    print(response.dict())
+except ConnectionError as e:
+    print(e)
+    print(e.response.dict())
+```
 
 ### Sandbox Usage
 
-    from ebaysdk.finding import Connection as Finding
-    api = Finding(domain='svcs.sandbox.ebay.com', appid="YOUR_APPID", config_file=None)
-    response = api.execute('findItemsAdvanced', {'keywords': 'Python'})
-    print(response.dict())
+```python
+from ebaysdk.finding import Connection as Finding
+
+api = Finding(domain='svcs.sandbox.ebay.com', appid="YOUR_APPID", config_file=None)
+response = api.execute('findItemsAdvanced', {'keywords': 'Python'})
+print(response.dict())
+```
 
 ### Public Methods
 
@@ -58,13 +67,17 @@ Keyword arguments to finding() constructor
 #### execute(verb, data)
 Execute the HTTP request.
 
-    response = api.execute('findItemsAdvanced', {'keywords': 'Python'})
+```python
+response = api.execute('findItemsAdvanced', {'keywords': 'Python'})
+```
 
 #### error()
 Returns a string of the HTTP call errors
 
-    if api.error():
-        print "has errors: %s" % api.error()
+```python
+if api.error():
+    print "has errors: %s" % api.error()
+```
 
 #### response.reply
 Return a response data object.
