@@ -1,7 +1,7 @@
 The parallel class can be used to execute concurrent API calls.
  
 ## Usage
-
+```python
     from ebaysdk.finding import Connection as Finding
     from ebaysdk.shopping import Connection as Shopping
     from ebaysdk.parallel import Parallel
@@ -32,3 +32,4 @@ The parallel class can be used to execute concurrent API calls.
         print api4.response.dict()
     except ConnectionError as e:
         raise e
+```
