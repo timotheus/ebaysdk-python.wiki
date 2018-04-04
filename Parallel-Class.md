@@ -1,6 +1,6 @@
 The parallel class can be used to execute concurrent API calls.
  
-##Usage
+## Usage
 
     from ebaysdk.finding import Connection as Finding
     from ebaysdk.shopping import Connection as Shopping
