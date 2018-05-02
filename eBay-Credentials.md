@@ -2,7 +2,7 @@
  2. Click on "My Account"
  3. Create a new Key Set
 
-If using the Trading API, generate a new token (if one does not already exist) following the directions in the eBay Developer Program Getting Tokens tutorial.
+If using the Trading API, generate a new token (if one does not already exist) following the directions in the eBay Developer Program [Getting Tokens tutorial](http://developer.ebay.com/devzone/xml/docs/howto/tokens/gettingtokens.html).
 
 ## ebay.yaml
 
