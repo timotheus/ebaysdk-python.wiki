@@ -1,13 +1,13 @@
 This SDK is a programmatic interface into the eBay APIs. It simplifies development and cuts development time by standardizing calls, response processing, error handling, and debugging across the Finding, Shopping, Merchandising & Trading APIs.
 
-In order to use eBay aspects of this utility you must first register with eBay to get your [developer credentials](http://developer.ebay.com).
+To use eBay aspects of this utility, you must first register with eBay to get your [developer credentials](http://developer.ebay.com).
 
 Support
 -------
 
-For developer support regarding the SDK code base please use this project's [Github issue tracking](https://github.com/timotheus/ebaysdk-perl/issues).
+For developer support regarding the SDK codebase, please use this project's [Github issue tracking](https://github.com/timotheus/ebaysdk-perl/issues).
 
-For developer support regarding the eBay APIs please use the [eBay Developer Forums](https://go.developer.ebay.com/developers/ebay/forums-support/support).
+For developer support regarding the eBay APIs, please use the [eBay Developer Forums](https://go.developer.ebay.com/developers/ebay/forums-support/support).
 
 License
 -------
