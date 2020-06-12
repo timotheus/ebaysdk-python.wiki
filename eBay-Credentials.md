@@ -6,7 +6,7 @@ If using the Trading API, generate a new token (if one does not already exist) f
 
 ## ebay.yaml
 
-ebay.yaml is used to easily load eBay API credentials. The SDK searches for ebay.yaml first in the current directory, then the user's home directory and finally /etc. To use the eBay APIs, this file must be present in one of these locations. Here are the required entries for each eBay API:
+To easily load eBay API credentials, we use ebay.yaml. The SDK searches for ebay.yaml first in the current directory, then the user's home directory and finally /etc; this file must be present in one of these locations to use the eBay APIs. Here are the required entries for each eBay API:
 
     Value       Finding         Merchandising 	Shopping     Trading
     -----------------------------------------------------------------
