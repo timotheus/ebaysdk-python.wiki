@@ -43,10 +43,10 @@ Return a DOM object (lxml dom) of the HTTP response content.
 Return a dictionary of the HTTP response content.
 
 #### response.content
-Returns the string content from HTTP response call.
+Return the string content from the HTTP response call.
 
 #### response_code()
-Returns the HTTP response code.
+Return the HTTP response code.
 
 #### response_status()
-Returns the HTTP response status
+Return the HTTP response status.
