@@ -1,4 +1,4 @@
-The Finding API enables developers to access eBay's next generation search capabilities. The Finding API enables developers to search for items using eBay's next generation Finding Platform. Buying applications can build search and browse experiences using the powerful search and search refinement capabilities offered by the Finding APIs. 
+The Finding API enables developers to access eBay's next-generation search capabilities. The Finding API helps developers search for items using eBay's next generation Finding Platform. Buying applications can build search and browse experiences using the powerful search and search refinement capabilities offered by the Finding APIs. 
 
 ### Usage
     
@@ -16,7 +16,7 @@ except ConnectionError as e:
 ```
 
 ### Usage With YAML
-Place a [YAML file](https://github.com/timotheus/ebaysdk-python/wiki/YAML-Configuration/) in your home or /etc/ directory and reference that filename when constructing the object. The default YAML filename is "ebay.yaml". If you use this name it will automatically get picked up.
+Place a [YAML file](https://github.com/timotheus/ebaysdk-python/wiki/YAML-Configuration/) in your home or /etc/ directory and reference that filename when constructing the object. The default YAML filename is "ebay.yaml". If you use this name, it will automatically get picked up.
 
 ```python
 from ebaysdk.finding import Connection as Finding
@@ -89,16 +89,16 @@ Return a DOM object (lxml dom) of the HTTP response content.
 Return a dictionary of the HTTP response content.
 
 #### response.content
-Returns the string content from HTTP response call.
+Return the string content from the HTTP response call.
 
 #### response_code()
-Returns the HTTP response code.
+Return the HTTP response code.
 
 #### response_status()
-Returns the HTTP response status
+Return the HTTP response status.
 
 #### response_codes()
-Returns an array of eBay response codes
+Return an array of eBay response codes.
 
 ### API Use Cases
 
