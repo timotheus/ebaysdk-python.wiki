@@ -1,4 +1,4 @@
-The YAML file can be used to configure your ebaysdk. Values defined in the YAML file will get picked up by the SDK. These values do not override any values set in the code when instantiating the object.
+Configure your ebaysdk with the YAML file. Values defined in the YAML file will get picked up by the SDK. These values do not override any values set in the code when instantiating the object.
  
 ## Sample YAML
 
@@ -33,7 +33,7 @@ open.api.ebay.com:
 ```
 
 ## Usage
-By default the SDK will look for a file named "ebay.yaml" in the current, home, and /etc directories; and in this order. The name of this file can be changed, it just needs to be passed along to the constructor.
+By default, the SDK will look for a file named "ebay.yaml" in the current, home, and /etc directories; and in this order. The name of this file can be changed; it just needs to be passed along to the constructor.
 
 ```python
 ebaysdk.finding.Connection(config_file='myebay.yaml')
