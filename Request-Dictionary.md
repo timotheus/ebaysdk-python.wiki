@@ -1,4 +1,4 @@
-The request dictionary can be quite mystical as to how it converts the dictionary to XML. Here I'll layout a few examples to illustrate the primary use cases. If you're ever unsure what the xml will be you can import the dict2xml function and try it out.
+The request dictionary can be quite mystical as to how it converts the dictionary to XML. Here I'll lay out a few examples to illustrate the primary use cases. If you're ever unsure what the XML will be, you can import the dict2xml function and try it out.
 
   ```
   from ebaysdk.utils import dict2xml
