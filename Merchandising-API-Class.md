@@ -1,4 +1,4 @@
-The Merchandising API provides developers with an easy way to surface available items and products on eBay that provide good value or are otherwise popular with eBay buyers. Shopping portals and widgets can use the API and create applications that engage users with contextually relevant products and items.  
+The Merchandising API provides developers with an easy way to surface available items and products on eBay that are good value or are otherwise popular with eBay buyers. Shopping portals and widgets can use the API and create applications that engage users with contextually relevant products and items.  
 
 ### Usage
     
@@ -13,7 +13,7 @@ The Merchandising API provides developers with an easy way to surface available 
         print(e.response.dict())
 
 ### Usage With YAML
-Place a [YAML file](https://github.com/timotheus/ebaysdk-python/wiki/YAML-Configuration/) in your home or /etc/ directory and reference that filename when constructing the object. The default YAML filename is "ebay.yaml". If you use this name it will automatically get picked up.
+Place a [YAML file](https://github.com/timotheus/ebaysdk-python/wiki/YAML-Configuration/) in your home or /etc/ directory and reference that filename when constructing the object. The default YAML filename is "ebay.yaml". If you use this name, it will automatically get picked up.
 
     from ebaysdk.merchandising import Connection as Merchandising
     api = merchandising(config_file='myfile.yaml')
@@ -67,16 +67,16 @@ Return a DOM object (lxml dom) of the HTTP response content.
 Return a dictionary of the HTTP response content.
 
 #### response.content
-Returns the string content from HTTP response call.
+Return the string content from the HTTP response call.
 
 #### response.reply
-Returns a response data object
+Return the response data object.
 
 #### response_code()
-Returns the HTTP response code.
+Return the HTTP response code.
 
 #### response_status()
-Returns the HTTP response status
+Return the HTTP response status.
 
 ### API Use Cases
 
