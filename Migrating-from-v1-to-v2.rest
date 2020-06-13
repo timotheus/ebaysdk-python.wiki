@@ -1,7 +1,7 @@
 Migrating from ebaysdk v1 to v2
 ===============================
 
-Sadly version 2 of this SDK has come to contain a few changes that break backward compatibility. These changes were necessary to optimize this project and help keep it moving forward. Below I’ll highlight the changes and point out code changes that you may need to make.
+Sadly version 2 of this SDK has come to contain a few changes that break backward compatibility. These changes were necessary to optimize this project and help keep it moving forward. Below I’ll highlight the differences and point out code changes that you may need to make.
 
 Summary of Changes
 ------------------
@@ -22,7 +22,7 @@ What's New?
      
      * object representation of the response content (perfect for introspection in iPython)
      * forces list context on appropriate nodes
-     * converts date values to datetime object on appropriate nodes
+     * converts date values to datetime object on relevant nodes
   
   ```
   import datetime
