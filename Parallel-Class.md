@@ -1,4 +1,4 @@
-The parallel class can be used to execute concurrent API calls.
+Use the parallel class to execute concurrent API calls.
  
 ## Usage
 ```python
