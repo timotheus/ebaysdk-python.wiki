@@ -4,7 +4,7 @@ We optimized the eBay Shopping APIs for size, speed and usability. The lightweig
     
     from ebaysdk.shopping import Connection as Shopping
     try:    
-        api = Shopping(appid="YOUR_APPID")
+        api = Shopping(appid="YOUR_APPID", config_file=None)
         response = api.execute('FindPopularItems', {'QueryKeywords': 'Python'})
         print(response.dict())
         print(response.reply)
