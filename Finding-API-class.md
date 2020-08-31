@@ -76,7 +76,7 @@ Returns a string of the HTTP call errors
 
 ```python
 if api.error():
-    print "has errors: %s" % api.error()
+    print("has errors: %s" % api.error())
 ```
 
 #### response.reply
