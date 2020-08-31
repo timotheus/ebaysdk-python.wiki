@@ -4,7 +4,7 @@ The Merchandising API provides developers with an easy way to surface available 
     
     from ebaysdk.merchandising import Connection as Merchandising
     try:
-        api = Merchandising(appid="YOUR_APPID")
+        api = Merchandising(appid="YOUR_APPID", config_file=None)
         response = api.execute('getMostWatchedItems', {'maxResults': 10})
         print(response.dict())
         print(response.reply)
