@@ -5,6 +5,8 @@ Use the parallel class to execute concurrent API calls.
     from ebaysdk.finding import Connection as Finding
     from ebaysdk.shopping import Connection as Shopping
     from ebaysdk.parallel import Parallel
+    # If you are using Python 3.x, make sure to import ebaysdk.parallel _before_ the other parts of the SDK.
+    # Otherwise, you will get an exception when you call p.wait()
 
     try:
         p = Parallel()
