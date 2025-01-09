@@ -61,7 +61,7 @@ The Old and the New
   * New imports
 
   ```
-  from ebaysdk.finding import Connection as finding
+  from ebaysdk.finding import Connection as Finding
   ```
 
 * execute() method returns a response object instead of self. 
